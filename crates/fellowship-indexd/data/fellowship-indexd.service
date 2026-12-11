@@ -1,9 +1,8 @@
 [Unit]
 Description=File search index
 Documentation=https://github.com/FellowShipOS/fellowship-index
-# Started with the session, so the index stays current with no window open.
-PartOf=graphical-session.target
-After=graphical-session.target
+# Started at login, so the index stays current with no window open; also
+# started over D-Bus by the first search.
 
 [Service]
 Type=dbus
@@ -20,4 +19,4 @@ RestrictRealtime=yes
 SystemCallArchitectures=native
 
 [Install]
-WantedBy=graphical-session.target
+WantedBy=default.target
