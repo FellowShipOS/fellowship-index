@@ -1,0 +1,4 @@
+[D-BUS Service]
+Name=org.fellowship.Index1
+Exec=/usr/bin/fellowship-indexd
+SystemdService=fellowship-indexd.service
